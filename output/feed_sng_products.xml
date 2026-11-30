@@ -29,7 +29,6 @@
     <g:custom_label_1>Zomer</g:custom_label_1>
     <g:custom_label_3>Albanië</g:custom_label_3>
     <g:custom_number_0>1697</g:custom_number_0>
-    <g:custom_number_2>3</g:custom_number_2>
   </item>
   <item>
     <g:id>371</g:id>
@@ -56,7 +55,6 @@
     <g:custom_label_1>Winter</g:custom_label_1>
     <g:custom_label_3>België</g:custom_label_3>
     <g:custom_number_0>699</g:custom_number_0>
-    <g:custom_number_2>1</g:custom_number_2>
   </item>
   <item>
     <g:id>372</g:id>
@@ -83,7 +81,6 @@
     <g:custom_label_1>Winter</g:custom_label_1>
     <g:custom_label_3>Duitsland</g:custom_label_3>
     <g:custom_number_0>699</g:custom_number_0>
-    <g:custom_number_2>1</g:custom_number_2>
   </item>
   <item>
     <g:id>380</g:id>
@@ -111,7 +108,6 @@
     <g:custom_label_2>Winter</g:custom_label_2>
     <g:custom_label_3>Egypte</g:custom_label_3>
     <g:custom_number_0>1369</g:custom_number_0>
-    <g:custom_number_2>4</g:custom_number_2>
   </item>
   <item>
     <g:id>430</g:id>
@@ -138,7 +134,6 @@
     <g:custom_label_1>Zomer</g:custom_label_1>
     <g:custom_label_3>Griekenland</g:custom_label_3>
     <g:custom_number_0>1559</g:custom_number_0>
-    <g:custom_number_2>8</g:custom_number_2>
   </item>
   <item>
     <g:id>444</g:id>
@@ -165,7 +160,6 @@
     <g:custom_label_1>Zomer</g:custom_label_1>
     <g:custom_label_3>Italië</g:custom_label_3>
     <g:custom_number_0>859</g:custom_number_0>
-    <g:custom_number_2>9</g:custom_number_2>
   </item>
   <item>
     <g:id>376</g:id>
@@ -193,7 +187,6 @@
     <g:custom_label_2>Wintersport</g:custom_label_2>
     <g:custom_label_3>Italië</g:custom_label_3>
     <g:custom_number_0>1199</g:custom_number_0>
-    <g:custom_number_2>3</g:custom_number_2>
   </item>
   <item>
     <g:id>437</g:id>
@@ -220,7 +213,6 @@
     <g:custom_label_1>Zomer</g:custom_label_1>
     <g:custom_label_3>Italië</g:custom_label_3>
     <g:custom_number_0>1169</g:custom_number_0>
-    <g:custom_number_2>9</g:custom_number_2>
   </item>
   <item>
     <g:id>379</g:id>
@@ -248,7 +240,6 @@
     <g:custom_label_2>Wintersport</g:custom_label_2>
     <g:custom_label_3>Oostenrijk</g:custom_label_3>
     <g:custom_number_0>1469</g:custom_number_0>
-    <g:custom_number_2>2</g:custom_number_2>
   </item>
   <item>
     <g:id>381</g:id>
@@ -276,7 +267,6 @@
     <g:custom_label_2>Wintersport</g:custom_label_2>
     <g:custom_label_3>Oostenrijk</g:custom_label_3>
     <g:custom_number_0>1499</g:custom_number_0>
-    <g:custom_number_2>3</g:custom_number_2>
   </item>
   <item>
     <g:id>377</g:id>
@@ -304,7 +294,6 @@
     <g:custom_label_2>Wintersport</g:custom_label_2>
     <g:custom_label_3>Oostenrijk</g:custom_label_3>
     <g:custom_number_0>1099</g:custom_number_0>
-    <g:custom_number_2>2</g:custom_number_2>
   </item>
   <item>
     <g:id>424</g:id>
@@ -332,7 +321,6 @@
     <g:custom_label_2>Wintersport</g:custom_label_2>
     <g:custom_label_3>Oostenrijk</g:custom_label_3>
     <g:custom_number_0>1399</g:custom_number_0>
-    <g:custom_number_2>3</g:custom_number_2>
   </item>
   <item>
     <g:id>443</g:id>
@@ -359,7 +347,6 @@
     <g:custom_label_1>Winter</g:custom_label_1>
     <g:custom_label_3>Portugal</g:custom_label_3>
     <g:custom_number_0>1769</g:custom_number_0>
-    <g:custom_number_2>2</g:custom_number_2>
   </item>
   <item>
     <g:id>378</g:id>
@@ -386,7 +373,6 @@
     <g:custom_label_1>Winter</g:custom_label_1>
     <g:custom_label_3>Zweden</g:custom_label_3>
     <g:custom_number_0>2174</g:custom_number_0>
-    <g:custom_number_2>2</g:custom_number_2>
   </item>
   </channel>
 </rss>
