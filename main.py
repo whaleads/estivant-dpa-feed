@@ -134,27 +134,40 @@ DEPARTURES_JS = r"""
     if (/volgeboekt/i.test(t)) status = 'volgeboekt';
     else if (/laatste plekken/i.test(t)) status = 'laatste';
     else if (/beschikbaar/i.test(t)) status = 'beschikbaar';
-    out.push({ path, days: dm ? parseInt(dm[1], 10) : 0, status });
+    // Leeftijd per vertrek (vooral SNG: volwassen-leeftijdsrange, bv. "50–69 jr")
+    const ageEl = el.querySelector('.vk-c-age');
+    const age = ageEl ? (ageEl.textContent || '').trim() : '';
+    out.push({ path, days: dm ? parseInt(dm[1], 10) : 0, status, age });
   }
   return out;
 }
 """
 
 
+def norm_age_range(s):
+    """'50–69 jr' -> '50-69' (en-dash -> hyphen, 'jr' en spaties eraf)."""
+    s = (s or "").replace("–", "-").replace("—", "-")
+    s = re.sub(r"\s*jr\.?\s*", "", s, flags=re.IGNORECASE)
+    return s.replace(" ", "").strip()
+
+
 def aggregate_departures(rows):
-    """Vertrek-rijen -> map path -> {availability, duration_days, durations_all, departures}."""
+    """Vertrek-rijen -> map path -> {availability, duration_days, durations_all, departures, age_ranges}."""
     from collections import Counter
     agg = {}
     for r in rows or []:
         path = (r.get("path") or "").rstrip("/")
         if not path:
             continue
-        e = agg.setdefault(path, {"days": [], "bookable": False, "count": 0})
+        e = agg.setdefault(path, {"days": [], "bookable": False, "count": 0, "ages": set()})
         e["count"] += 1
         if r.get("days"):
             e["days"].append(r["days"])
         if r.get("status") in ("beschikbaar", "laatste"):
             e["bookable"] = True
+        age = norm_age_range(r.get("age"))
+        if age:
+            e["ages"].add(age)
     res = {}
     for path, e in agg.items():
         dur = Counter(e["days"]).most_common(1)[0][0] if e["days"] else 0
@@ -163,6 +176,7 @@ def aggregate_departures(rows):
             "duration_days": dur,
             "durations_all": sorted(set(e["days"])),
             "departures": e["count"],
+            "age_ranges": sorted(e["ages"]),
         }
     return res
 
@@ -342,6 +356,13 @@ async def crawl():
             durations_all = dep.get("durations_all", [])
             departures_count = dep.get("departures", 0)
 
+            # Leeftijd: EOG = fijne kind-buckets uit REIZEN; SNG heeft geen REIZEN-leeftijd,
+            # dus daar de volwassen-leeftijdsrange(s) uit de vertrekken (.vk-c-age) gebruiken.
+            if not age_buckets:
+                age_buckets = dep.get("age_ranges", [])
+                if not age_raw:
+                    age_raw = " | ".join(age_buckets)
+
             listing = {
                 "destination_id": str(item.get("item_id") or "").strip(),
                 "name": (item.get("item_name") or place).strip(),
@@ -362,7 +383,7 @@ async def crawl():
                 # fijne facetten uit REIZEN
                 "accommodatie": accommodatie,
                 "schoolvakantie": schoolvakantie,
-                "age_groups": "|".join(age_buckets),   # pipe voor Meta i_contains
+                "age_groups": " | ".join(age_buckets),  # ' | ' voor leesbaarheid (Meta i_contains blijft matchen)
                 "age_detail": age_raw,                 # ruwe buckets+score (CSV/Sheet)
                 # vertrekken (kalender)
                 "availability": availability,
@@ -573,8 +594,8 @@ def push_to_sheets(eog, sng):
             ws = sh.worksheet(tab)
             ws.clear()
         except gspread.WorksheetNotFound:
-            ws = sh.add_worksheet(title=tab, rows=max(10, len(rows) + 5), cols=len(CSV_HEADERS))
-        values = [CSV_HEADERS] + [_csv_row(d) for d in rows]
+            ws = sh.add_worksheet(title=tab, rows=max(10, len(rows) + 5), cols=len(PRODUCTS_CSV_HEADERS))
+        values = [PRODUCTS_CSV_HEADERS] + [_products_csv_row(d) for d in rows]
         ws.update(values, "A1")
         print(f"[sheets] tab {tab}: {len(rows)} reizen geschreven", flush=True)
 

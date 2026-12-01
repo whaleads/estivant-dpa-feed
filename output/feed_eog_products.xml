@@ -26,7 +26,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; België &gt; Actief</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Actief</g:custom_label_4>
@@ -56,7 +56,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; België &gt; Ontspanning</g:product_type>
     <g:custom_label_0>Winter</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Landhuis</g:custom_label_2>
     <g:custom_label_3>Kerstvakantie</g:custom_label_3>
     <g:custom_label_4>Ontspanning</g:custom_label_4>
@@ -86,7 +86,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Denemarken &gt; Watersport</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Watersport</g:custom_label_4>
@@ -116,7 +116,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Duitsland &gt; Wintersport</g:product_type>
     <g:custom_label_0>Winter</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_3>Voorjaarsvakantie</g:custom_label_3>
     <g:custom_label_4>Wintersport</g:custom_label_4>
@@ -146,7 +146,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Duitsland &gt; Actief</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>0-5|4-7|8-11</g:custom_label_1>
+    <g:custom_label_1>0-5 | 4-7 | 8-11</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Actief</g:custom_label_4>
@@ -176,7 +176,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Duitsland &gt; Actief</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Actief</g:custom_label_4>
@@ -206,7 +206,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Frankrijk &gt; Glamping</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Glamping</g:custom_label_4>
@@ -236,7 +236,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Frankrijk &gt; Actief</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Actief</g:custom_label_4>
@@ -266,7 +266,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Frankrijk &gt; Watersport</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>8-11|12-14|15+</g:custom_label_1>
+    <g:custom_label_1>8-11 | 12-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Watersport</g:custom_label_4>
@@ -296,7 +296,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Frankrijk &gt; Actief</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Actief</g:custom_label_4>
@@ -326,7 +326,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Griekenland &gt; Watersport</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>8-11|12-14|15+</g:custom_label_1>
+    <g:custom_label_1>8-11 | 12-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Zeilboot</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Watersport</g:custom_label_4>
@@ -356,7 +356,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Italië &gt; Strand</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Strand</g:custom_label_4>
@@ -386,7 +386,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Italië &gt; Ontspanning</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Ontspanning</g:custom_label_4>
@@ -416,7 +416,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Italië &gt; Glamping</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Glamping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Glamping</g:custom_label_4>
@@ -446,7 +446,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Italië &gt; Watersport</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Watersport</g:custom_label_4>
@@ -476,7 +476,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Italië &gt; Wintersport</g:product_type>
     <g:custom_label_0>Winter</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_3>Voorjaarsvakantie</g:custom_label_3>
     <g:custom_label_4>Wintersport</g:custom_label_4>
@@ -506,7 +506,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Kroatië &gt; Strand</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Strand</g:custom_label_4>
@@ -536,7 +536,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Nederland &gt; Strand</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Strand</g:custom_label_4>
@@ -566,7 +566,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Nederland &gt; Glamping</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-11</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-11</g:custom_label_1>
     <g:custom_label_2>Glamping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Glamping</g:custom_label_4>
@@ -596,7 +596,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Nederland &gt; Watersport</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Watersport</g:custom_label_4>
@@ -626,7 +626,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Nederland &gt; Ontspanning</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Ontspanning</g:custom_label_4>
@@ -656,7 +656,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Oostenrijk &gt; Wintersport</g:product_type>
     <g:custom_label_0>Winter</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Groepshuis</g:custom_label_2>
     <g:custom_label_3>Voorjaarsvakantie</g:custom_label_3>
     <g:custom_label_4>Wintersport</g:custom_label_4>
@@ -686,7 +686,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Oostenrijk &gt; Wintersport</g:product_type>
     <g:custom_label_0>Winter</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_3>Voorjaarsvakantie</g:custom_label_3>
     <g:custom_label_4>Wintersport</g:custom_label_4>
@@ -716,7 +716,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Oostenrijk &gt; Wintersport</g:product_type>
     <g:custom_label_0>Winter</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_3>Voorjaarsvakantie</g:custom_label_3>
     <g:custom_label_4>Wintersport</g:custom_label_4>
@@ -746,7 +746,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Oostenrijk &gt; Wintersport</g:product_type>
     <g:custom_label_0>Winter</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_3>Voorjaarsvakantie</g:custom_label_3>
     <g:custom_label_4>Wintersport</g:custom_label_4>
@@ -776,7 +776,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Oostenrijk &gt; Wintersport</g:product_type>
     <g:custom_label_0>Winter</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Groepshuis</g:custom_label_2>
     <g:custom_label_3>Voorjaarsvakantie</g:custom_label_3>
     <g:custom_label_4>Wintersport</g:custom_label_4>
@@ -806,7 +806,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Oostenrijk &gt; Actief</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-11|12-14</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-11 | 12-14</g:custom_label_1>
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Actief</g:custom_label_4>
@@ -836,7 +836,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Slovenië &gt; Actief</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Actief</g:custom_label_4>
@@ -866,7 +866,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Spanje &gt; Strand</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>8-11|12-14|15+</g:custom_label_1>
+    <g:custom_label_1>8-11 | 12-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Strand</g:custom_label_4>
@@ -896,7 +896,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Spanje &gt; Strand</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Appartement</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Strand</g:custom_label_4>
@@ -926,7 +926,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Spanje &gt; Strand</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Strand</g:custom_label_4>
@@ -956,7 +956,7 @@
     <g:brand>Estivant</g:brand>
     <g:product_type>Eenoudervakantie &gt; Zweden &gt; Actief</g:product_type>
     <g:custom_label_0>Zomer</g:custom_label_0>
-    <g:custom_label_1>4-7|8-14|15+</g:custom_label_1>
+    <g:custom_label_1>4-7 | 8-14 | 15+</g:custom_label_1>
     <g:custom_label_2>Camping</g:custom_label_2>
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Actief</g:custom_label_4>
