@@ -21,6 +21,21 @@ https://raw.githubusercontent.com/whaleads/estivant-dpa-feed/main/output/feed_sn
 
 ---
 
+## Facet-bron: REIZEN (vertrekkalender)
+De vertrekkalender bevat een ingebouwd `REIZEN`-script (live uit Grip) met per reis:
+EOG `[tripId, url, naam, land, accommodatie, thema, schoolvakantie, leeftijd]`, SNG zonder de laatste twee.
+De crawler leest dat uit (`fetch_reizen`) en koppelt op URL-pad. Hieruit komen: het **echte thema**
+(zodat `product_type` klopt), **accommodatie**, **schoolvakantie** en de **fijne leeftijdsbuckets**.
+
+Mapping (land+thema zitten ook in `product_type`, dus niet dubbel in labels):
+`custom_label_0` = seizoen · `custom_label_1` = leeftijd (pipe, bv. `4-7|8-11|12-14`) ·
+`custom_label_2` = accommodatie · `custom_label_3` = schoolvakantie · `custom_label_4` = thema.
+Kolom `age_detail` in de CSV bewaart de ruwe buckets met score (bv. `4-7:2,8 t/m 14:3,15+:3`).
+
+> Let op: de site-dataLayer leverde sinds ~nov alleen nog schoolvakantie als `item_category`,
+> waardoor `product_type` tijdelijk de schoolvakantie als 3e laag had (brak de thema-product-sets).
+> De REIZEN-bron herstelt het echte thema. Reisafstand zit niet in REIZEN en is vervallen.
+
 ## Feed-velden (products)
 `id` (=item_id), `title`, `description`, `availability` (in stock), `condition` (new), `price` (EUR), `link`, `image_link`, **`additional_image_link` (tot 10 extra foto's/reis)**, `brand` (Estivant), `product_type` (segment > land > categorie), `custom_label_0` (EOG/SNG), `custom_label_1` (categorie), `custom_label_2` (seizoen), `custom_label_3` (land), **`custom_label_4` (leeftijdsgroepen)**, `custom_number_0` (prijs als getal).
 
