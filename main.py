@@ -119,17 +119,78 @@ def parse_age_buckets(age_raw):
     return list(dict.fromkeys(out))   # dedup, volgorde behouden
 
 
+# JS die de gerenderde vertrek-rijen (.vk-trip) uitleest: per vertrek pad, duur, status.
+DEPARTURES_JS = r"""
+() => {
+  const rowsEls = [...document.querySelectorAll('.vk-trip')];
+  const out = [];
+  for (const el of rowsEls) {
+    const a = el.querySelector('a[href]');
+    let path = '';
+    if (a) { try { path = new URL(a.href, location.origin).pathname.replace(/\/$/, ''); } catch (e) {} }
+    const t = (el.innerText || '').replace(/\s+/g, ' ');
+    const dm = t.match(/(\d+)\s*dagen/i);
+    let status = '';
+    if (/volgeboekt/i.test(t)) status = 'volgeboekt';
+    else if (/laatste plekken/i.test(t)) status = 'laatste';
+    else if (/beschikbaar/i.test(t)) status = 'beschikbaar';
+    out.push({ path, days: dm ? parseInt(dm[1], 10) : 0, status });
+  }
+  return out;
+}
+"""
+
+
+def aggregate_departures(rows):
+    """Vertrek-rijen -> map path -> {availability, duration_days, durations_all, departures}."""
+    from collections import Counter
+    agg = {}
+    for r in rows or []:
+        path = (r.get("path") or "").rstrip("/")
+        if not path:
+            continue
+        e = agg.setdefault(path, {"days": [], "bookable": False, "count": 0})
+        e["count"] += 1
+        if r.get("days"):
+            e["days"].append(r["days"])
+        if r.get("status") in ("beschikbaar", "laatste"):
+            e["bookable"] = True
+    res = {}
+    for path, e in agg.items():
+        dur = Counter(e["days"]).most_common(1)[0][0] if e["days"] else 0
+        res[path] = {
+            "availability": "in stock" if e["bookable"] else "out of stock",
+            "duration_days": dur,
+            "durations_all": sorted(set(e["days"])),
+            "departures": e["count"],
+        }
+    return res
+
+
 async def fetch_reizen(page, seg):
-    """Laad de vertrekkalender en geef map: detail-path -> facetten uit REIZEN."""
+    """Laad de vertrekkalender; geef (facetten-map, vertrekken-map) per detail-path."""
     url = f"{BASE}/{'eenoudervakanties' if seg == 'eog' else 'singlereizen'}/vertrekkalender/"
     try:
         await page.goto(url, wait_until="domcontentloaded", timeout=45000)
-        rows = await page.evaluate(REIZEN_JS)
+        # Rijen laden progressief (Grip-data per reis): wacht tot het aantal .vk-trip stabiel is.
+        prev, stable = -1, 0
+        for _ in range(30):
+            cnt = await page.evaluate("document.querySelectorAll('.vk-trip').length")
+            if cnt > 0 and cnt == prev:
+                stable += 1
+                if stable >= 2:
+                    break
+            else:
+                stable = 0
+            prev = cnt
+            await page.wait_for_timeout(1500)
+        reizen_rows = await page.evaluate(REIZEN_JS)
+        dep_rows = await page.evaluate(DEPARTURES_JS)
     except Exception as e:
         print(f"[vertrekkalender] {seg}: fout bij laden ({e}) — overgeslagen", flush=True)
-        return {}
-    m = {}
-    for r in rows or []:
+        return {}, {}
+    facets = {}
+    for r in reizen_rows or []:
         try:
             path = str(r[1]).rstrip("/")
             info = {
@@ -139,11 +200,13 @@ async def fetch_reizen(page, seg):
                 "age_raw": (r[7].strip() if len(r) > 7 and r[7] else ""),
             }
             info["age_buckets"] = parse_age_buckets(info["age_raw"])
-            m[path] = info
+            facets[path] = info
         except Exception:
             continue
-    print(f"[vertrekkalender] {seg}: {len(m)} reizen uit REIZEN", flush=True)
-    return m
+    departures = aggregate_departures(dep_rows)
+    print(f"[vertrekkalender] {seg}: {len(facets)} reizen (REIZEN), "
+          f"{len(departures)} met vertrekdata ({len(dep_rows or [])} vertrekken)", flush=True)
+    return facets, departures
 
 
 def fetch_sitemap_paths():
@@ -218,11 +281,12 @@ async def crawl():
         )
         page = await ctx.new_page()
 
-        # Facet-verrijking uit de vertrekkalender (REIZEN): accommodatie, thema,
-        # schoolvakantie en fijne leeftijdsbuckets per reis.
-        reizen = {}
+        # Verrijking uit de vertrekkalender: facetten (REIZEN) + vertrekken (duur/beschikbaarheid).
+        reizen, departures = {}, {}
         for seg in ("eog", "sng"):
-            reizen.update(await fetch_reizen(page, seg))
+            f, d = await fetch_reizen(page, seg)
+            reizen.update(f)
+            departures.update(d)
 
         for path in trips:
             url = BASE + path
@@ -271,6 +335,13 @@ async def crawl():
             age_raw = rz.get("age_raw", "")
             season = derive_season(schoolvakantie, theme)
 
+            # Vertrekken uit de kalender: duur + beschikbaarheid (out of stock = alles volgeboekt).
+            dep = departures.get(path.rstrip("/"), {})
+            availability = dep.get("availability", "in stock")
+            duration_days = dep.get("duration_days", 0)
+            durations_all = dep.get("durations_all", [])
+            departures_count = dep.get("departures", 0)
+
             listing = {
                 "destination_id": str(item.get("item_id") or "").strip(),
                 "name": (item.get("item_name") or place).strip(),
@@ -293,6 +364,11 @@ async def crawl():
                 "schoolvakantie": schoolvakantie,
                 "age_groups": "|".join(age_buckets),   # pipe voor Meta i_contains
                 "age_detail": age_raw,                 # ruwe buckets+score (CSV/Sheet)
+                # vertrekken (kalender)
+                "availability": availability,
+                "duration_days": duration_days,
+                "durations_all": "|".join(str(x) for x in durations_all),
+                "departures": departures_count,
                 "additional_images": additional_images,
                 "seg": seg,
             }
@@ -400,7 +476,7 @@ def _rss_item(d):
     p.append(f"    <g:id>{escape(d['destination_id'])}</g:id>")
     p.append(f"    <g:title>{escape(d['name'])}</g:title>")
     p.append(f"    <g:description>{escape(d['description'])}</g:description>")
-    p.append("    <g:availability>in stock</g:availability>")
+    p.append(f"    <g:availability>{d.get('availability') or 'in stock'}</g:availability>")
     p.append("    <g:condition>new</g:condition>")
     p.append(f"    <g:price>{escape(d['price'])}</g:price>")
     p.append(f"    <g:link>{escape(d['url'])}</g:link>")
@@ -424,6 +500,10 @@ def _rss_item(d):
     if d.get("type"):
         p.append(f"    <g:custom_label_4>{escape(d['type'])}</g:custom_label_4>")
     p.append(f"    <g:custom_number_0>{d['price_number']}</g:custom_number_0>")
+    if d.get("duration_days"):
+        p.append(f"    <g:custom_number_1>{d['duration_days']}</g:custom_number_1>")
+    if d.get("departures"):
+        p.append(f"    <g:custom_number_2>{d['departures']}</g:custom_number_2>")
     p.append("  </item>")
     return "\n".join(p)
 
@@ -449,17 +529,19 @@ PRODUCTS_CSV_HEADERS = [
     "id", "title", "description", "availability", "condition", "price",
     "link", "image_link", "additional_image_link", "brand", "product_type",
     "custom_label_0", "custom_label_1", "custom_label_2", "custom_label_3", "custom_label_4",
-    "custom_number_0", "age_detail",
+    "custom_number_0", "custom_number_1", "custom_number_2",
+    "age_detail", "durations_all",
 ]
 
 
 def _products_csv_row(d):
     return [
-        d["destination_id"], d["name"], d["description"], "in stock", "new", d["price"],
+        d["destination_id"], d["name"], d["description"], d.get("availability") or "in stock", "new", d["price"],
         d["url"], d["image_url"], ",".join(d.get("additional_images", [])), "Estivant", _product_type(d),
         d.get("season", ""), d.get("age_groups", ""), d.get("accommodatie", ""),
         d.get("schoolvakantie", ""), d["type"],
-        d["price_number"], d.get("age_detail", ""),
+        d["price_number"], d.get("duration_days", "") or "", d.get("departures", "") or "",
+        d.get("age_detail", ""), d.get("durations_all", ""),
     ]
 
 

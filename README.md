@@ -32,6 +32,8 @@ Mapping (land+thema zitten ook in `product_type`, dus niet dubbel in labels):
 `custom_label_2` = accommodatie · `custom_label_3` = schoolvakantie · `custom_label_4` = thema.
 Kolom `age_detail` in de CSV bewaart de ruwe buckets met score (bv. `4-7:2,8 t/m 14:3,15+:3`).
 
+**Vertrekken (duur + beschikbaarheid)** komen uit de gerenderde kalender-rijen (`.vk-trip`, Grip-data), geaggregeerd per reis: `custom_number_1` = reisduur (dagen, modus), `custom_number_2` = aantal vertrekken, en `availability` = **out of stock zodra álle vertrekken volgeboekt zijn** (anders in stock). De crawler wacht tot het aantal rijen stabiel is (progressief laden). Geldt voor EOG én SNG.
+
 > Let op: de site-dataLayer leverde sinds ~nov alleen nog schoolvakantie als `item_category`,
 > waardoor `product_type` tijdelijk de schoolvakantie als 3e laag had (brak de thema-product-sets).
 > De REIZEN-bron herstelt het echte thema. Reisafstand zit niet in REIZEN en is vervallen.

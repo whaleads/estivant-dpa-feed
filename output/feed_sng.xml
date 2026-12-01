@@ -121,7 +121,7 @@
       <component name="country">Griekenland</component>
     </address>
     <neighborhood>Samos</neighborhood>
-    <type>Zomer</type>
+    <type>Strand</type>
     <type>Singlereis</type>
     <custom_number_0>1559</custom_number_0>
     <custom_label_0>Singlereis</custom_label_0>
@@ -147,7 +147,7 @@
       <component name="country">Italië</component>
     </address>
     <neighborhood>Gardameer</neighborhood>
-    <type>Zomer</type>
+    <type>Cultuur</type>
     <type>Singlereis</type>
     <custom_number_0>859</custom_number_0>
     <custom_label_0>Singlereis</custom_label_0>
@@ -173,7 +173,7 @@
       <component name="country">Italië</component>
     </address>
     <neighborhood>Marilleva</neighborhood>
-    <type>Winter</type>
+    <type>Wintersport</type>
     <type>Singlereis</type>
     <custom_number_0>1199</custom_number_0>
     <custom_label_0>Singlereis</custom_label_0>
@@ -253,7 +253,7 @@
       <component name="country">Oostenrijk</component>
     </address>
     <neighborhood>Mittersill</neighborhood>
-    <type>Winter</type>
+    <type>Wintersport</type>
     <type>Singlereis</type>
     <custom_number_0>1499</custom_number_0>
     <custom_label_0>Singlereis</custom_label_0>
@@ -307,7 +307,7 @@
       <component name="country">Oostenrijk</component>
     </address>
     <neighborhood>Wagrain</neighborhood>
-    <type>Winter</type>
+    <type>Wintersport</type>
     <type>Singlereis</type>
     <custom_number_0>1399</custom_number_0>
     <custom_label_0>Singlereis</custom_label_0>
@@ -334,7 +334,7 @@
       <component name="country">Portugal</component>
     </address>
     <neighborhood>Madeira</neighborhood>
-    <type>Winter</type>
+    <type>Wandelen</type>
     <type>Singlereis</type>
     <custom_number_0>1769</custom_number_0>
     <custom_label_0>Singlereis</custom_label_0>

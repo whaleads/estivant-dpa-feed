@@ -31,6 +31,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Actief</g:custom_label_4>
     <g:custom_number_0>232</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>9</g:custom_number_2>
   </item>
   <item>
     <g:id>357</g:id>
@@ -59,6 +61,8 @@
     <g:custom_label_3>Kerstvakantie</g:custom_label_3>
     <g:custom_label_4>Ontspanning</g:custom_label_4>
     <g:custom_number_0>696</g:custom_number_0>
+    <g:custom_number_1>5</g:custom_number_1>
+    <g:custom_number_2>1</g:custom_number_2>
   </item>
   <item>
     <g:id>394</g:id>
@@ -87,6 +91,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Watersport</g:custom_label_4>
     <g:custom_number_0>199</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>8</g:custom_number_2>
   </item>
   <item>
     <g:id>356</g:id>
@@ -115,6 +121,8 @@
     <g:custom_label_3>Voorjaarsvakantie</g:custom_label_3>
     <g:custom_label_4>Wintersport</g:custom_label_4>
     <g:custom_number_0>657</g:custom_number_0>
+    <g:custom_number_1>5</g:custom_number_1>
+    <g:custom_number_2>1</g:custom_number_2>
   </item>
   <item>
     <g:id>395</g:id>
@@ -143,6 +151,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Actief</g:custom_label_4>
     <g:custom_number_0>265</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>9</g:custom_number_2>
   </item>
   <item>
     <g:id>446</g:id>
@@ -171,6 +181,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Actief</g:custom_label_4>
     <g:custom_number_0>199</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>8</g:custom_number_2>
   </item>
   <item>
     <g:id>403</g:id>
@@ -199,6 +211,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Glamping</g:custom_label_4>
     <g:custom_number_0>232</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>8</g:custom_number_2>
   </item>
   <item>
     <g:id>402</g:id>
@@ -227,6 +241,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Actief</g:custom_label_4>
     <g:custom_number_0>265</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>8</g:custom_number_2>
   </item>
   <item>
     <g:id>400</g:id>
@@ -255,6 +271,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Watersport</g:custom_label_4>
     <g:custom_number_0>498</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>7</g:custom_number_2>
   </item>
   <item>
     <g:id>401</g:id>
@@ -283,12 +301,14 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Actief</g:custom_label_4>
     <g:custom_number_0>232</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>9</g:custom_number_2>
   </item>
   <item>
     <g:id>404</g:id>
     <g:title>Eenoudervakantie Flottieljezeilen</g:title>
     <g:description>Zeil met je kinderen langs de Griekse kust tijdens een flottielje reis. Beleef vrijheid, avontuur en vakantie met eenoudergezinnen. Bekijk de zeilvakanties!</g:description>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>1644.00 EUR</g:price>
     <g:link>https://www.estivant.nl/eenoudervakanties/griekenland/flottielje-zeilen/</g:link>
@@ -311,6 +331,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Watersport</g:custom_label_4>
     <g:custom_number_0>1644</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>4</g:custom_number_2>
   </item>
   <item>
     <g:id>406</g:id>
@@ -339,6 +361,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Strand</g:custom_label_4>
     <g:custom_number_0>212</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>7</g:custom_number_2>
   </item>
   <item>
     <g:id>410</g:id>
@@ -367,6 +391,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Ontspanning</g:custom_label_4>
     <g:custom_number_0>199</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>7</g:custom_number_2>
   </item>
   <item>
     <g:id>412</g:id>
@@ -395,6 +421,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Glamping</g:custom_label_4>
     <g:custom_number_0>299</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>9</g:custom_number_2>
   </item>
   <item>
     <g:id>407</g:id>
@@ -423,6 +451,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Watersport</g:custom_label_4>
     <g:custom_number_0>232</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>7</g:custom_number_2>
   </item>
   <item>
     <g:id>411</g:id>
@@ -451,6 +481,8 @@
     <g:custom_label_3>Voorjaarsvakantie</g:custom_label_3>
     <g:custom_label_4>Wintersport</g:custom_label_4>
     <g:custom_number_0>897</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>1</g:custom_number_2>
   </item>
   <item>
     <g:id>413</g:id>
@@ -479,6 +511,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Strand</g:custom_label_4>
     <g:custom_number_0>332</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>8</g:custom_number_2>
   </item>
   <item>
     <g:id>414</g:id>
@@ -507,6 +541,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Strand</g:custom_label_4>
     <g:custom_number_0>299</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>8</g:custom_number_2>
   </item>
   <item>
     <g:id>415</g:id>
@@ -535,6 +571,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Glamping</g:custom_label_4>
     <g:custom_number_0>264</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>11</g:custom_number_2>
   </item>
   <item>
     <g:id>416</g:id>
@@ -563,6 +601,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Watersport</g:custom_label_4>
     <g:custom_number_0>199</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>8</g:custom_number_2>
   </item>
   <item>
     <g:id>417</g:id>
@@ -591,6 +631,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Ontspanning</g:custom_label_4>
     <g:custom_number_0>99</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>13</g:custom_number_2>
   </item>
   <item>
     <g:id>363</g:id>
@@ -619,6 +661,8 @@
     <g:custom_label_3>Voorjaarsvakantie</g:custom_label_3>
     <g:custom_label_4>Wintersport</g:custom_label_4>
     <g:custom_number_0>1196</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>1</g:custom_number_2>
   </item>
   <item>
     <g:id>360</g:id>
@@ -647,6 +691,8 @@
     <g:custom_label_3>Voorjaarsvakantie</g:custom_label_3>
     <g:custom_label_4>Wintersport</g:custom_label_4>
     <g:custom_number_0>997</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>2</g:custom_number_2>
   </item>
   <item>
     <g:id>359</g:id>
@@ -675,6 +721,8 @@
     <g:custom_label_3>Voorjaarsvakantie</g:custom_label_3>
     <g:custom_label_4>Wintersport</g:custom_label_4>
     <g:custom_number_0>1297</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>1</g:custom_number_2>
   </item>
   <item>
     <g:id>366</g:id>
@@ -703,6 +751,8 @@
     <g:custom_label_3>Voorjaarsvakantie</g:custom_label_3>
     <g:custom_label_4>Wintersport</g:custom_label_4>
     <g:custom_number_0>1196</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>2</g:custom_number_2>
   </item>
   <item>
     <g:id>419</g:id>
@@ -731,6 +781,8 @@
     <g:custom_label_3>Voorjaarsvakantie</g:custom_label_3>
     <g:custom_label_4>Wintersport</g:custom_label_4>
     <g:custom_number_0>997</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>1</g:custom_number_2>
   </item>
   <item>
     <g:id>418</g:id>
@@ -759,6 +811,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Actief</g:custom_label_4>
     <g:custom_number_0>662</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>7</g:custom_number_2>
   </item>
   <item>
     <g:id>420</g:id>
@@ -787,6 +841,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Actief</g:custom_label_4>
     <g:custom_number_0>332</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>8</g:custom_number_2>
   </item>
   <item>
     <g:id>391</g:id>
@@ -815,12 +871,14 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Strand</g:custom_label_4>
     <g:custom_number_0>298</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>8</g:custom_number_2>
   </item>
   <item>
     <g:id>422</g:id>
     <g:title>Eenoudervakantie L'Estartit - Appartementen</g:title>
     <g:description>Ga mee op eenoudervakantie naar de Costa Brava in een appartement in L’Estartit. Geniet van strand, activiteiten en gezelligheid met eenoudergezinnen.</g:description>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>532.00 EUR</g:price>
     <g:link>https://www.estivant.nl/eenoudervakanties/spanje/appartementen-lestartit/</g:link>
@@ -843,6 +901,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Strand</g:custom_label_4>
     <g:custom_number_0>532</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>6</g:custom_number_2>
   </item>
   <item>
     <g:id>421</g:id>
@@ -871,6 +931,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Strand</g:custom_label_4>
     <g:custom_number_0>265</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>8</g:custom_number_2>
   </item>
   <item>
     <g:id>445</g:id>
@@ -899,6 +961,8 @@
     <g:custom_label_3>Zomervakantie</g:custom_label_3>
     <g:custom_label_4>Actief</g:custom_label_4>
     <g:custom_number_0>232</g:custom_number_0>
+    <g:custom_number_1>15</g:custom_number_1>
+    <g:custom_number_2>8</g:custom_number_2>
   </item>
   </channel>
 </rss>

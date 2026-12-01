@@ -28,12 +28,14 @@
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_4>Rondreis</g:custom_label_4>
     <g:custom_number_0>1697</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>3</g:custom_number_2>
   </item>
   <item>
     <g:id>371</g:id>
     <g:title>Singlereis Antwerpen</g:title>
     <g:description>Ga mee op singlereis naar Antwerpen en vier de feestdagen bij onze zuiderburen! Te boeken voor zowel een gezellige kerst als een feestelijk oud &amp; nieuw!</g:description>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>699.00 EUR</g:price>
     <g:link>https://www.estivant.nl/singlereizen/belgie/antwerpen-feestdagen/</g:link>
@@ -53,6 +55,8 @@
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_4>Stedentrip</g:custom_label_4>
     <g:custom_number_0>699</g:custom_number_0>
+    <g:custom_number_1>4</g:custom_number_1>
+    <g:custom_number_2>1</g:custom_number_2>
   </item>
   <item>
     <g:id>372</g:id>
@@ -78,6 +82,8 @@
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_4>Stedentrip</g:custom_label_4>
     <g:custom_number_0>699</g:custom_number_0>
+    <g:custom_number_1>5</g:custom_number_1>
+    <g:custom_number_2>1</g:custom_number_2>
   </item>
   <item>
     <g:id>380</g:id>
@@ -103,6 +109,8 @@
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_4>Strand</g:custom_label_4>
     <g:custom_number_0>1369</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>4</g:custom_number_2>
   </item>
   <item>
     <g:id>430</g:id>
@@ -128,6 +136,8 @@
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_4>Strand</g:custom_label_4>
     <g:custom_number_0>1559</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>8</g:custom_number_2>
   </item>
   <item>
     <g:id>444</g:id>
@@ -153,6 +163,8 @@
     <g:custom_label_2>Glamping</g:custom_label_2>
     <g:custom_label_4>Cultuur</g:custom_label_4>
     <g:custom_number_0>859</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>9</g:custom_number_2>
   </item>
   <item>
     <g:id>376</g:id>
@@ -179,6 +191,8 @@
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_4>Wintersport</g:custom_label_4>
     <g:custom_number_0>1199</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>3</g:custom_number_2>
   </item>
   <item>
     <g:id>437</g:id>
@@ -204,6 +218,8 @@
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_4>Wandelen</g:custom_label_4>
     <g:custom_number_0>1169</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>9</g:custom_number_2>
   </item>
   <item>
     <g:id>379</g:id>
@@ -230,6 +246,8 @@
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_4>Wintersport</g:custom_label_4>
     <g:custom_number_0>1469</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>2</g:custom_number_2>
   </item>
   <item>
     <g:id>381</g:id>
@@ -256,6 +274,8 @@
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_4>Wintersport</g:custom_label_4>
     <g:custom_number_0>1499</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>3</g:custom_number_2>
   </item>
   <item>
     <g:id>377</g:id>
@@ -282,12 +302,14 @@
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_4>Wintersport</g:custom_label_4>
     <g:custom_number_0>1099</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>2</g:custom_number_2>
   </item>
   <item>
     <g:id>424</g:id>
     <g:title>Singlereis Wagrain</g:title>
     <g:description>Ga mee op single wintersport naar Wagrain. Uitgebreid skigebied, hotel vlakbij de skilift en bruisende apres-ski om de hoek!</g:description>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>1399.00 EUR</g:price>
     <g:link>https://www.estivant.nl/singlereizen/oostenrijk/wagrain/</g:link>
@@ -308,6 +330,8 @@
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_4>Wintersport</g:custom_label_4>
     <g:custom_number_0>1399</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>3</g:custom_number_2>
   </item>
   <item>
     <g:id>443</g:id>
@@ -333,12 +357,14 @@
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_4>Wandelen</g:custom_label_4>
     <g:custom_number_0>1769</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>2</g:custom_number_2>
   </item>
   <item>
     <g:id>378</g:id>
     <g:title>Singlereis Lapland</g:title>
     <g:description>Ga mee op singlereis naar Lapland: husky's, sneeuwscooters en misschien het noorderlicht. Met een groep singles en een Nederlandse reisbegeleider.</g:description>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>2174.00 EUR</g:price>
     <g:link>https://www.estivant.nl/singlereizen/zweden/lapland/</g:link>
@@ -359,6 +385,8 @@
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_4>Wintersport</g:custom_label_4>
     <g:custom_number_0>2174</g:custom_number_0>
+    <g:custom_number_1>5</g:custom_number_1>
+    <g:custom_number_2>2</g:custom_number_2>
   </item>
   </channel>
 </rss>

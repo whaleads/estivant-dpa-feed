@@ -45,7 +45,7 @@
       <component name="country">België</component>
     </address>
     <neighborhood>Vielsalm</neighborhood>
-    <type>Kerstvakantie</type>
+    <type>Ontspanning</type>
     <type>Eenoudervakantie</type>
     <custom_number_0>696</custom_number_0>
     <custom_label_0>Eenoudervakantie</custom_label_0>
@@ -101,7 +101,7 @@
       <component name="country">Duitsland</component>
     </address>
     <neighborhood>Altastenberg-Winterberg</neighborhood>
-    <type>Voorjaarsvakantie</type>
+    <type>Wintersport</type>
     <type>Eenoudervakantie</type>
     <custom_number_0>657</custom_number_0>
     <custom_label_0>Eenoudervakantie</custom_label_0>
@@ -605,7 +605,7 @@
       <component name="country">Oostenrijk</component>
     </address>
     <neighborhood>Flachau</neighborhood>
-    <type>Voorjaarsvakantie</type>
+    <type>Wintersport</type>
     <type>Eenoudervakantie</type>
     <custom_number_0>1196</custom_number_0>
     <custom_label_0>Eenoudervakantie</custom_label_0>
@@ -633,7 +633,7 @@
       <component name="country">Oostenrijk</component>
     </address>
     <neighborhood>Jenig-Nassfeld</neighborhood>
-    <type>Voorjaarsvakantie</type>
+    <type>Wintersport</type>
     <type>Eenoudervakantie</type>
     <custom_number_0>997</custom_number_0>
     <custom_label_0>Eenoudervakantie</custom_label_0>
@@ -661,7 +661,7 @@
       <component name="country">Oostenrijk</component>
     </address>
     <neighborhood>Maria Alm</neighborhood>
-    <type>Voorjaarsvakantie</type>
+    <type>Wintersport</type>
     <type>Eenoudervakantie</type>
     <custom_number_0>1297</custom_number_0>
     <custom_label_0>Eenoudervakantie</custom_label_0>
@@ -689,7 +689,7 @@
       <component name="country">Oostenrijk</component>
     </address>
     <neighborhood>Niederau</neighborhood>
-    <type>Voorjaarsvakantie</type>
+    <type>Wintersport</type>
     <type>Eenoudervakantie</type>
     <custom_number_0>1196</custom_number_0>
     <custom_label_0>Eenoudervakantie</custom_label_0>
@@ -717,7 +717,7 @@
       <component name="country">Oostenrijk</component>
     </address>
     <neighborhood>Scheffau</neighborhood>
-    <type>Voorjaarsvakantie</type>
+    <type>Wintersport</type>
     <type>Eenoudervakantie</type>
     <custom_number_0>997</custom_number_0>
     <custom_label_0>Eenoudervakantie</custom_label_0>
