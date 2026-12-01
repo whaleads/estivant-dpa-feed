@@ -36,7 +36,7 @@
     <url>https://www.estivant.nl/singlereizen/belgie/antwerpen-feestdagen/</url>
     <name>Singlereis Antwerpen</name>
     <description>Ga mee op singlereis naar Antwerpen en vier de feestdagen bij onze zuiderburen! Te boeken voor zowel een gezellige kerst als een feestelijk oud &amp; nieuw!</description>
-    <price>699.00 EUR</price>
+    <price>929.00 EUR</price>
     <address format="simple">
       <component name="city">Antwerpen</component>
       <component name="region">België</component>
@@ -45,7 +45,7 @@
     <neighborhood>Antwerpen</neighborhood>
     <type>Stedentrip</type>
     <type>Singlereis</type>
-    <custom_number_0>699</custom_number_0>
+    <custom_number_0>929</custom_number_0>
     <custom_label_0>Singlereis</custom_label_0>
     <custom_label_1>Stedentrip</custom_label_1>
     <custom_label_3>België</custom_label_3>
