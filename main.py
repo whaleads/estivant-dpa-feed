@@ -151,6 +151,44 @@ def norm_age_range(s):
     return s.replace(" ", "").strip()
 
 
+def merge_age_ranges(buckets):
+    """Voeg aaneengesloten/overlappende leeftijdsranges samen tot één span; gaten blijven gesplitst.
+    '4-7 | 8-14 | 15+' -> '4+'   | '4-8 | 8-12 | 16+' -> ['4-12','16+']   | '40-59 | 55-75' -> '40-75'.
+    Open einde ('N+') heeft geen bovengrens. Niet-parsebare labels blijven ongewijzigd staan.
+    """
+    nums, raws = [], []
+    for b in buckets or []:
+        b = (b or "").strip()
+        if not b:
+            continue
+        m = re.match(r"^(\d+)\+$", b)
+        if m:
+            nums.append((int(m.group(1)), None)); continue
+        m = re.match(r"^(\d+)-(\d+)$", b)
+        if m:
+            lo, hi = int(m.group(1)), int(m.group(2))
+            nums.append((min(lo, hi), max(lo, hi))); continue
+        raws.append(b)
+    # sorteer op ondergrens; open einde (hi None) achteraan bij gelijke lo
+    nums.sort(key=lambda t: (t[0], t[1] is None, t[1] or 0))
+    merged = []
+    for lo, hi in nums:
+        if not merged:
+            merged.append([lo, hi]); continue
+        plo, phi = merged[-1]
+        if phi is None:                      # vorige is open einde: alles erna valt erbinnen
+            merged[-1][0] = min(plo, lo)
+        elif lo <= phi + 1:                  # overlap of aansluitend -> samenvoegen
+            merged[-1][1] = None if hi is None else max(phi, hi)
+        else:                                # gat -> apart blok
+            merged.append([lo, hi])
+    out = [f"{lo}+" if hi is None else f"{lo}-{hi}" for lo, hi in merged]
+    for r in raws:
+        if r not in out:
+            out.append(r)
+    return out
+
+
 def aggregate_departures(rows):
     """Vertrek-rijen -> map path -> {availability, duration_days, durations_all, departures, age_ranges}."""
     from collections import Counter
@@ -383,7 +421,7 @@ async def crawl():
                 # fijne facetten uit REIZEN
                 "accommodatie": accommodatie,
                 "schoolvakantie": schoolvakantie,
-                "age_groups": " | ".join(age_buckets),  # ' | ' voor leesbaarheid (Meta i_contains blijft matchen)
+                "age_groups": " | ".join(merge_age_ranges(age_buckets)),  # aaneengesloten ranges samengevoegd; gaten blijven gesplitst
                 "age_detail": age_raw,                 # ruwe buckets+score (CSV/Sheet)
                 # vertrekken (kalender)
                 "availability": availability,
