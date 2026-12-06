@@ -10,7 +10,7 @@
     <url>https://www.estivant.nl/singlereizen/albanie/rondreis-albanie/</url>
     <name>Singlereis Albanië</name>
     <description>Ga mee op singlereis naar Albanië en ontdek een authentiek stukje Europa. Maak een rondreis langs de plekken Tirana, Berat en Serandë. Bekijk deze groepsreis!</description>
-    <price>1697.00 EUR</price>
+    <price>1714.00 EUR</price>
     <address format="simple">
       <component name="city">Albanië</component>
       <component name="region">Albanië</component>
@@ -19,7 +19,7 @@
     <neighborhood>Albanië</neighborhood>
     <type>Rondreis</type>
     <type>Singlereis</type>
-    <custom_number_0>1697</custom_number_0>
+    <custom_number_0>1714</custom_number_0>
     <custom_label_0>Singlereis</custom_label_0>
     <custom_label_1>Rondreis</custom_label_1>
     <custom_label_3>Albanië</custom_label_3>
@@ -51,32 +51,6 @@
     <custom_label_3>België</custom_label_3>
     <product_tags>Stedentrip</product_tags>
     <product_tags>België</product_tags>
-    <product_tags>Singlereis</product_tags>
-  </listing>
-  <listing>
-    <image>
-      <url>https://www.estivant.nl/media/fgfnzjm4/berliner_weihnachtszeit18_c_visitberlin_foto_dagmar_schwelle.jpg?rxy=0.4824561403508772,0.5163562895951391&amp;width=1440&amp;height=775&amp;format=webp&amp;quality=80&amp;v=1dd24bba3180e90</url>
-      <tag>Stedentrip</tag>
-    </image>
-    <destination_id>372</destination_id>
-    <url>https://www.estivant.nl/singlereizen/duitsland/berlijn-feestdagen/</url>
-    <name>Singlereis Berlijn</name>
-    <description>Ga mee op singlereis naar Berlijn en vier de feestdagen in deze bruisende stad. Kies je voor een gezellige kerst of knallend oud &amp; nieuw?</description>
-    <price>699.00 EUR</price>
-    <address format="simple">
-      <component name="city">Berlijn</component>
-      <component name="region">Duitsland</component>
-      <component name="country">Duitsland</component>
-    </address>
-    <neighborhood>Berlijn</neighborhood>
-    <type>Stedentrip</type>
-    <type>Singlereis</type>
-    <custom_number_0>699</custom_number_0>
-    <custom_label_0>Singlereis</custom_label_0>
-    <custom_label_1>Stedentrip</custom_label_1>
-    <custom_label_3>Duitsland</custom_label_3>
-    <product_tags>Stedentrip</product_tags>
-    <product_tags>Duitsland</product_tags>
     <product_tags>Singlereis</product_tags>
   </listing>
   <listing>
