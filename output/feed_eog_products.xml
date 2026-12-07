@@ -751,14 +751,12 @@
     <g:custom_label_3>Voorjaarsvakantie</g:custom_label_3>
     <g:custom_label_4>Wintersport</g:custom_label_4>
     <g:custom_number_0>1196</g:custom_number_0>
-    <g:custom_number_1>8</g:custom_number_1>
-    <g:custom_number_2>2</g:custom_number_2>
   </item>
   <item>
     <g:id>419</g:id>
     <g:title>Eenoudervakantie Scheffau</g:title>
     <g:description>Ga samen met je kinderen op wintersport in Scheffau bij Wilder Kaiser. Geniet van sneeuw, activiteiten en gezelligheid met eenoudergezinnen.</g:description>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>997.00 EUR</g:price>
     <g:link>https://www.estivant.nl/eenoudervakanties/oostenrijk/scheffau/</g:link>
