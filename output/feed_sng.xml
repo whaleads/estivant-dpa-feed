@@ -294,32 +294,6 @@
   </listing>
   <listing>
     <image>
-      <url>https://www.estivant.nl/media/5bxph15i/mick-waanders-mwjzbdl1er8-unsplash.jpg?rxy=0.4824561403508772,0.6917293233082706&amp;width=1440&amp;height=775&amp;format=webp&amp;quality=80&amp;v=1dd34a1fcb96390</url>
-      <tag>Wandelen</tag>
-    </image>
-    <destination_id>443</destination_id>
-    <url>https://www.estivant.nl/singlereizen/portugal/madeira/</url>
-    <name>Singlereis Madeira</name>
-    <description>Tijdens deze singlereis maken we vrijwel elke dag een nieuwe adembenemende hike over de mooiste paden van Madeira. Bekijk deze wandelreis hier!</description>
-    <price>1769.00 EUR</price>
-    <address format="simple">
-      <component name="city">Madeira</component>
-      <component name="region">Portugal</component>
-      <component name="country">Portugal</component>
-    </address>
-    <neighborhood>Madeira</neighborhood>
-    <type>Wandelen</type>
-    <type>Singlereis</type>
-    <custom_number_0>1769</custom_number_0>
-    <custom_label_0>Singlereis</custom_label_0>
-    <custom_label_1>Wandelen</custom_label_1>
-    <custom_label_3>Portugal</custom_label_3>
-    <product_tags>Wandelen</product_tags>
-    <product_tags>Portugal</product_tags>
-    <product_tags>Singlereis</product_tags>
-  </listing>
-  <listing>
-    <image>
       <url>https://www.estivant.nl/media/rhxbyxuw/istock-1124834050-2.jpg?rxy=0.4912343137557996,0.5457646284756823&amp;width=1440&amp;height=775&amp;format=webp&amp;quality=80&amp;v=1dad78ecadf2340</url>
       <tag>Wintersport</tag>
     </image>
