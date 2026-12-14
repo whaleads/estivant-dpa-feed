@@ -130,6 +130,13 @@ DEPARTURES_JS = r"""
     if (a) { try { path = new URL(a.href, location.origin).pathname.replace(/\/$/, ''); } catch (e) {} }
     const t = (el.innerText || '').replace(/\s+/g, ' ');
     const dm = t.match(/(\d+)\s*dagen/i);
+    // Vertrekmaand uit de datum vooraan de rij, bv. "do 21 jan ..." -> 1
+    const mm = t.match(/\b(\d{1,2})\s+(jan|feb|mrt|maart|apr|mei|jun|juni|jul|juli|aug|sep|sept|okt|nov|dec)\b/i);
+    let month = 0;
+    if (mm) {
+      const map = { jan:1, feb:2, mrt:3, maart:3, apr:4, mei:5, jun:6, juni:6, jul:7, juli:7, aug:8, sep:9, sept:9, okt:10, nov:11, dec:12 };
+      month = map[mm[2].toLowerCase()] || 0;
+    }
     let status = '';
     if (/volgeboekt/i.test(t)) status = 'volgeboekt';
     else if (/laatste plekken/i.test(t)) status = 'laatste';
@@ -137,7 +144,7 @@ DEPARTURES_JS = r"""
     // Leeftijd per vertrek (vooral SNG: volwassen-leeftijdsrange, bv. "50–69 jr")
     const ageEl = el.querySelector('.vk-c-age');
     const age = ageEl ? (ageEl.textContent || '').trim() : '';
-    out.push({ path, days: dm ? parseInt(dm[1], 10) : 0, status, age });
+    out.push({ path, days: dm ? parseInt(dm[1], 10) : 0, status, age, month });
   }
   return out;
 }
@@ -159,7 +166,7 @@ def aggregate_departures(rows):
         path = (r.get("path") or "").rstrip("/")
         if not path:
             continue
-        e = agg.setdefault(path, {"days": [], "bookable": False, "count": 0, "ages": set()})
+        e = agg.setdefault(path, {"days": [], "bookable": False, "count": 0, "ages": set(), "months": set()})
         e["count"] += 1
         if r.get("days"):
             e["days"].append(r["days"])
@@ -168,6 +175,8 @@ def aggregate_departures(rows):
         age = norm_age_range(r.get("age"))
         if age:
             e["ages"].add(age)
+        if r.get("month"):
+            e["months"].add(r["month"])
     res = {}
     for path, e in agg.items():
         dur = Counter(e["days"]).most_common(1)[0][0] if e["days"] else 0
@@ -177,6 +186,7 @@ def aggregate_departures(rows):
             "durations_all": sorted(set(e["days"])),
             "departures": e["count"],
             "age_ranges": sorted(e["ages"]),
+            "months": sorted(e["months"]),
         }
     return res
 
@@ -271,13 +281,28 @@ def clean_place(item_name, slug):
 
 
 def derive_season(schoolvakantie, thema):
-    """Winter / Zomer afleiden uit schoolvakantie + thema."""
+    """Winter / Zomer afleiden uit schoolvakantie + thema (fallback zonder kalender-vertrekken)."""
     s = f"{schoolvakantie} {thema}".lower()
     if any(w in s for w in ("kerst", "voorjaar", "wintersport", "winter")):
         return "Winter"
     if any(w in s for w in ("zomer", "herfst", "mei", "hemelvaart", "pinksteren")):
         return "Zomer"
     return ""
+
+
+def season_from_months(months, schoolvakantie="", thema=""):
+    """Seizoen uit de ECHTE vertrekmaanden (kalender). Winter = vertrek jan/feb/mrt,
+    Zomer = vertrek apr t/m okt. Pipe-lijst bij beide. Val terug op thema als er
+    geen kalender-vertrekken zijn (reis niet in de vertrekkalender)."""
+    parts = []
+    ms = set(months or [])
+    if ms & {1, 2, 3}:
+        parts.append("Winter")
+    if ms & {4, 5, 6, 7, 8, 9, 10}:
+        parts.append("Zomer")
+    if parts:
+        return " | ".join(parts)
+    return derive_season(schoolvakantie, thema)
 
 
 async def crawl():
@@ -347,7 +372,6 @@ async def crawl():
             schoolvakantie = rz.get("schoolvakantie", "")
             age_buckets = rz.get("age_buckets", [])
             age_raw = rz.get("age_raw", "")
-            season = derive_season(schoolvakantie, theme)
 
             # Vertrekken uit de kalender: duur + beschikbaarheid (out of stock = alles volgeboekt).
             dep = departures.get(path.rstrip("/"), {})
@@ -355,6 +379,9 @@ async def crawl():
             duration_days = dep.get("duration_days", 0)
             durations_all = dep.get("durations_all", [])
             departures_count = dep.get("departures", 0)
+
+            # Seizoen uit de ECHTE vertrekmaanden (Winter = vertrek jan/feb/mrt); thema als fallback.
+            season = season_from_months(dep.get("months", []), schoolvakantie, theme)
 
             # Leeftijd: EOG = fijne kind-buckets uit REIZEN; SNG heeft geen REIZEN-leeftijd,
             # dus daar de volwassen-leeftijdsrange(s) uit de vertrekken (.vk-c-age) gebruiken.
