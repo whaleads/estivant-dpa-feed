@@ -170,7 +170,9 @@ def aggregate_departures(rows):
         e["count"] += 1
         if r.get("days"):
             e["days"].append(r["days"])
-        if r.get("status") in ("beschikbaar", "laatste"):
+        # Boekbaar = elk vertrek dat NIET volgeboekt is (dus ook "Op aanvraag").
+        # Alleen out of stock als ALLE vertrekken volgeboekt zijn.
+        if r.get("status") != "volgeboekt":
             e["bookable"] = True
         age = norm_age_range(r.get("age"))
         if age:
