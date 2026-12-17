@@ -297,4 +297,31 @@
     <product_tags>Oostenrijk</product_tags>
     <product_tags>Singlereis</product_tags>
   </listing>
+  <listing>
+    <image>
+      <url>https://www.estivant.nl/media/rhxbyxuw/istock-1124834050-2.jpg?rxy=0.4912343137557996,0.5457646284756823&amp;width=1440&amp;height=775&amp;format=webp&amp;quality=80&amp;v=1dad78ecadf2340</url>
+      <tag>Wintersport</tag>
+    </image>
+    <destination_id>378</destination_id>
+    <url>https://www.estivant.nl/singlereizen/zweden/lapland/</url>
+    <name>Singlereis Lapland</name>
+    <description>Ga mee op singlereis naar Lapland: husky's, sneeuwscooters en misschien het noorderlicht. Met een groep singles en een Nederlandse reisbegeleider.</description>
+    <price>2174.00 EUR</price>
+    <address format="simple">
+      <component name="city">Lapland</component>
+      <component name="region">Zweden</component>
+      <component name="country">Zweden</component>
+    </address>
+    <neighborhood>Lapland</neighborhood>
+    <type>Wintersport</type>
+    <type>Singlereis</type>
+    <custom_number_0>2174</custom_number_0>
+    <custom_label_0>Singlereis</custom_label_0>
+    <custom_label_1>Wintersport</custom_label_1>
+    <custom_label_2>Winter</custom_label_2>
+    <custom_label_3>Zweden</custom_label_3>
+    <product_tags>Wintersport</product_tags>
+    <product_tags>Zweden</product_tags>
+    <product_tags>Singlereis</product_tags>
+  </listing>
 </listings>
