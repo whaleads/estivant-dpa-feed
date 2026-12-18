@@ -118,7 +118,7 @@
     <url>https://www.estivant.nl/singlereizen/italie/marilleva/</url>
     <name>Singlereis Marilleva</name>
     <description>Ga met andere singles op wintersport in Marilleva. Ontdek Val di Sole en Trentino en geniet samen van skiën, sneeuw en gezelligheid.</description>
-    <price>1199.00 EUR</price>
+    <price>899.00 EUR</price>
     <address format="simple">
       <component name="city">Marilleva</component>
       <component name="region">Italië</component>
@@ -127,7 +127,7 @@
     <neighborhood>Marilleva</neighborhood>
     <type>Wintersport</type>
     <type>Singlereis</type>
-    <custom_number_0>1199</custom_number_0>
+    <custom_number_0>899</custom_number_0>
     <custom_label_0>Singlereis</custom_label_0>
     <custom_label_1>Wintersport</custom_label_1>
     <custom_label_2>Winter</custom_label_2>
@@ -279,7 +279,7 @@
     <url>https://www.estivant.nl/singlereizen/oostenrijk/wagrain/</url>
     <name>Singlereis Wagrain</name>
     <description>Ga mee op single wintersport naar Wagrain. Uitgebreid skigebied, hotel vlakbij de skilift en bruisende apres-ski om de hoek!</description>
-    <price>1399.00 EUR</price>
+    <price>999.00 EUR</price>
     <address format="simple">
       <component name="city">Wagrain</component>
       <component name="region">Oostenrijk</component>
@@ -288,7 +288,7 @@
     <neighborhood>Wagrain</neighborhood>
     <type>Wintersport</type>
     <type>Singlereis</type>
-    <custom_number_0>1399</custom_number_0>
+    <custom_number_0>999</custom_number_0>
     <custom_label_0>Singlereis</custom_label_0>
     <custom_label_1>Wintersport</custom_label_1>
     <custom_label_2>Winter</custom_label_2>
