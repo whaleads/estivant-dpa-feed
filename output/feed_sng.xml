@@ -57,6 +57,33 @@
   </listing>
   <listing>
     <image>
+      <url>https://www.estivant.nl/media/znafzb5w/georgi%C3%AB.jpg?width=1440&amp;height=775&amp;format=webp&amp;quality=80&amp;v=1db1966c87e2370</url>
+      <tag>Rondreis</tag>
+    </image>
+    <destination_id>427</destination_id>
+    <url>https://www.estivant.nl/singlereizen/georgie/rondreis-georgie/</url>
+    <name>Singlereis Georgië</name>
+    <description>Ga mee op singlereis naar Georgië en maak kennis met dit verrassende land! Raften, paardrijden, grotten, cultuur en fantastisch eten. Bekijk deze groepsreis!</description>
+    <price>1918.00 EUR</price>
+    <address format="simple">
+      <component name="city">Georgië</component>
+      <component name="region">Georgië</component>
+      <component name="country">Georgië</component>
+    </address>
+    <neighborhood>Georgië</neighborhood>
+    <type>Rondreis</type>
+    <type>Singlereis</type>
+    <custom_number_0>1918</custom_number_0>
+    <custom_label_0>Singlereis</custom_label_0>
+    <custom_label_1>Rondreis</custom_label_1>
+    <custom_label_2>Zomer</custom_label_2>
+    <custom_label_3>Georgië</custom_label_3>
+    <product_tags>Rondreis</product_tags>
+    <product_tags>Georgië</product_tags>
+    <product_tags>Singlereis</product_tags>
+  </listing>
+  <listing>
+    <image>
       <url>https://www.estivant.nl/media/ufnnztbs/istock-1419953437.jpg?rxy=0.48872180451127817,0.6575091299839192&amp;width=1440&amp;height=775&amp;format=webp&amp;quality=80&amp;v=1dd736d575a0610</url>
       <tag>Strand</tag>
     </image>
@@ -161,6 +188,33 @@
     <custom_label_3>Italië</custom_label_3>
     <product_tags>Wandelen</product_tags>
     <product_tags>Italië</product_tags>
+    <product_tags>Singlereis</product_tags>
+  </listing>
+  <listing>
+    <image>
+      <url>https://www.estivant.nl/media/rzchl0nr/3-pakostane-kajak-waterval.jpg?rxy=0.5213032581453634,0.4076858813700919&amp;width=1440&amp;height=775&amp;format=webp&amp;quality=80&amp;v=1dcbba5aa546d90</url>
+      <tag>Actief</tag>
+    </image>
+    <destination_id>288</destination_id>
+    <url>https://www.estivant.nl/singlereizen/kroatie/pakostane/</url>
+    <name>Singlereis Pakostane</name>
+    <description>Ga mee op singlereis naar Pakostane. Kampeer aan zee, vlak bij natuurparken: ideaal voor activiteiten als hiken en kajakken. Bekijk deze groepsreis!</description>
+    <price>899.00 EUR</price>
+    <address format="simple">
+      <component name="city">Pakostane</component>
+      <component name="region">Kroatië</component>
+      <component name="country">Kroatië</component>
+    </address>
+    <neighborhood>Pakostane</neighborhood>
+    <type>Actief</type>
+    <type>Singlereis</type>
+    <custom_number_0>899</custom_number_0>
+    <custom_label_0>Singlereis</custom_label_0>
+    <custom_label_1>Actief</custom_label_1>
+    <custom_label_2>Zomer</custom_label_2>
+    <custom_label_3>Kroatië</custom_label_3>
+    <product_tags>Actief</product_tags>
+    <product_tags>Kroatië</product_tags>
     <product_tags>Singlereis</product_tags>
   </listing>
   <listing>
