@@ -64,7 +64,7 @@
     <url>https://www.estivant.nl/singlereizen/georgie/rondreis-georgie/</url>
     <name>Singlereis Georgië</name>
     <description>Ga mee op singlereis naar Georgië en maak kennis met dit verrassende land! Raften, paardrijden, grotten, cultuur en fantastisch eten. Bekijk deze groepsreis!</description>
-    <price>1918.00 EUR</price>
+    <price>1928.00 EUR</price>
     <address format="simple">
       <component name="city">Georgië</component>
       <component name="region">Georgië</component>
@@ -73,13 +73,39 @@
     <neighborhood>Georgië</neighborhood>
     <type>Rondreis</type>
     <type>Singlereis</type>
-    <custom_number_0>1918</custom_number_0>
+    <custom_number_0>1928</custom_number_0>
     <custom_label_0>Singlereis</custom_label_0>
     <custom_label_1>Rondreis</custom_label_1>
     <custom_label_2>Zomer</custom_label_2>
     <custom_label_3>Georgië</custom_label_3>
     <product_tags>Rondreis</product_tags>
     <product_tags>Georgië</product_tags>
+    <product_tags>Singlereis</product_tags>
+  </listing>
+  <listing>
+    <image>
+      <url>https://www.estivant.nl/media/ewpfbcb0/corfu-baai-grieks-eiland.jpg?width=1440&amp;height=775&amp;format=webp&amp;quality=80&amp;v=1dd916315590bd0</url>
+      <tag>Strand</tag>
+    </image>
+    <destination_id>429</destination_id>
+    <url>https://www.estivant.nl/singlereizen/griekenland/corfu/</url>
+    <name>Singlereis Corfu</name>
+    <description>Ga mee op singlereis naar Corfu, en ontdek dit prachtige groene eiland samen met je reisgenoten. Combineer strand, natuur en cultuur. Bekijk deze groepsreis!</description>
+    <price>1256.00 EUR</price>
+    <address format="simple">
+      <component name="city">Corfu</component>
+      <component name="region">Griekenland</component>
+      <component name="country">Griekenland</component>
+    </address>
+    <neighborhood>Corfu</neighborhood>
+    <type>Strand</type>
+    <type>Singlereis</type>
+    <custom_number_0>1256</custom_number_0>
+    <custom_label_0>Singlereis</custom_label_0>
+    <custom_label_1>Strand</custom_label_1>
+    <custom_label_3>Griekenland</custom_label_3>
+    <product_tags>Strand</product_tags>
+    <product_tags>Griekenland</product_tags>
     <product_tags>Singlereis</product_tags>
   </listing>
   <listing>
@@ -215,32 +241,6 @@
     <custom_label_3>Kroatië</custom_label_3>
     <product_tags>Actief</product_tags>
     <product_tags>Kroatië</product_tags>
-    <product_tags>Singlereis</product_tags>
-  </listing>
-  <listing>
-    <image>
-      <url>https://www.estivant.nl/media/pn1iqz24/1-sng-fotoslider-745-x-400-groenlo.jpg?rxy=0.48872743197576796,0.7100122313755539&amp;width=1440&amp;height=775&amp;format=webp&amp;quality=80&amp;v=1db2eba39de5b30</url>
-      <tag>Wandelen</tag>
-    </image>
-    <destination_id>369</destination_id>
-    <url>https://www.estivant.nl/singlereizen/nederland/kerst-in-groenlo/</url>
-    <name>Singlereis Groenlo</name>
-    <description>Ga mee op singlereis naar Groenlo en vier kerst in de Achterhoek. Inclusief halfpension, een feestelijk 5-gangendiner en je eigen kamer. Bekijk de reis!</description>
-    <price>696.00 EUR</price>
-    <address format="simple">
-      <component name="city">Groenlo</component>
-      <component name="region">Nederland</component>
-      <component name="country">Nederland</component>
-    </address>
-    <neighborhood>Groenlo</neighborhood>
-    <type>Wandelen</type>
-    <type>Singlereis</type>
-    <custom_number_0>696</custom_number_0>
-    <custom_label_0>Singlereis</custom_label_0>
-    <custom_label_1>Wandelen</custom_label_1>
-    <custom_label_3>Nederland</custom_label_3>
-    <product_tags>Wandelen</product_tags>
-    <product_tags>Nederland</product_tags>
     <product_tags>Singlereis</product_tags>
   </listing>
   <listing>
