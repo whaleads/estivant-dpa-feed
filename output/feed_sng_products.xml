@@ -97,7 +97,7 @@
     <g:description>Ga mee op singlereis naar Corfu, en ontdek dit prachtige groene eiland samen met je reisgenoten. Combineer strand, natuur en cultuur. Bekijk deze groepsreis!</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
-    <g:price>1256.00 EUR</g:price>
+    <g:price>1296.00 EUR</g:price>
     <g:link>https://www.estivant.nl/singlereizen/griekenland/corfu/</g:link>
     <g:image_link>https://www.estivant.nl/media/ewpfbcb0/corfu-baai-grieks-eiland.jpg?width=1440&amp;height=775&amp;format=webp&amp;quality=80&amp;v=1dd916315590bd0</g:image_link>
     <g:additional_image_link>https://www.estivant.nl/media/r23ny20i/4-20250618_115514-2.jpg</g:additional_image_link>
@@ -112,9 +112,13 @@
     <g:additional_image_link>https://www.estivant.nl/media/qjvbwwmy/6-20250618_152052-2.jpg</g:additional_image_link>
     <g:brand>Estivant</g:brand>
     <g:product_type>Singlereis &gt; Griekenland &gt; Strand</g:product_type>
+    <g:custom_label_0>Zomer</g:custom_label_0>
+    <g:custom_label_1>30-49 | 40-59 | 50-69</g:custom_label_1>
     <g:custom_label_2>Hotel</g:custom_label_2>
     <g:custom_label_4>Strand</g:custom_label_4>
-    <g:custom_number_0>1256</g:custom_number_0>
+    <g:custom_number_0>1296</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>6</g:custom_number_2>
   </item>
   <item>
     <g:id>430</g:id>
@@ -231,6 +235,64 @@
     <g:custom_number_0>1169</g:custom_number_0>
     <g:custom_number_1>8</g:custom_number_1>
     <g:custom_number_2>9</g:custom_number_2>
+  </item>
+  <item>
+    <g:id>438</g:id>
+    <g:title>Singlereis Sardinië</g:title>
+    <g:description>Ga mee op singlereis naar Sardinië. Loop vanuit je eigen tent zó het strand op en ontdek watersportactiviteiten in de omgeving. Bekijk deze groepsreis!</g:description>
+    <g:availability>in stock</g:availability>
+    <g:condition>new</g:condition>
+    <g:price>1131.00 EUR</g:price>
+    <g:link>https://www.estivant.nl/singlereizen/italie/sardinie/</g:link>
+    <g:image_link>https://www.estivant.nl/media/zs1ar2ad/sardinie-italie.jpg?width=1440&amp;height=775&amp;format=webp&amp;quality=80&amp;v=1dd920e129c1800</g:image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/blzjrpsw/mensen-in-water-sardinie.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/sxjn4x55/img_5494.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/jjchhqki/whatsapp-image-2025-09-15-at-125148-1.jpeg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/p0foedyp/istock-2036146732.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/4ntmrnde/d7c2594f-ce6a-49a4-913a-8ca8451f2ac8.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/lvudsaoz/estivant-single-vakantie-reizen-itali%C3%AB-sardini%C3%AB-zomer-2023-reisbegeleider-maria-1.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/3jopma02/istock-886958930-1.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/msxlwogr/estivant-single-vakantie-reizen-itali%C3%AB-sardini%C3%AB-zomer-2023-wandeling-hike.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/cw4d3tsq/estivant-single-vakantie-reizen-itali%C3%AB-sardini%C3%AB-zomer-2023-zonsondergang-watersport-sup-kayak-1.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/dasmuihk/eten-op-het-strand-op-sardinie.jpg</g:additional_image_link>
+    <g:brand>Estivant</g:brand>
+    <g:product_type>Singlereis &gt; Italië &gt; Actief</g:product_type>
+    <g:custom_label_0>Zomer</g:custom_label_0>
+    <g:custom_label_1>25-39 | 30-49 | 40-59</g:custom_label_1>
+    <g:custom_label_2>Camping</g:custom_label_2>
+    <g:custom_label_4>Actief</g:custom_label_4>
+    <g:custom_number_0>1131</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>10</g:custom_number_2>
+  </item>
+  <item>
+    <g:id>431</g:id>
+    <g:title>Singlereis Toscane</g:title>
+    <g:description>Ga mee op singlereis naar Toscane. Ontdek steden als Siena en Lucca, en schuif aan voor een diner bij een Toscaanse wijnboer. Bekijk deze groepsreis!</g:description>
+    <g:availability>in stock</g:availability>
+    <g:condition>new</g:condition>
+    <g:price>1413.00 EUR</g:price>
+    <g:link>https://www.estivant.nl/singlereizen/italie/toscane/</g:link>
+    <g:image_link>https://www.estivant.nl/media/xqjbdvkg/estivant-single-vakantie-reizen-itali%C3%AB-toscane-zomer-2024-kathedraal-florence.jpg?rxy=0.474937343358396,0.8349385010309512&amp;width=1440&amp;height=775&amp;format=webp&amp;quality=80&amp;v=1dcc0eaf60141b0</g:image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/hiwn0t0n/dsc05235-1.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/nckkhii1/f94affcb-1828-4a13-8186-f8bd163beb88-1.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/c4jka3i4/estivant-single-vakantie-reizen-italie-toscane-siena-piazzo-di-campo.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/aqnczqyq/estivant-single-vakantie-reizen-itali%C3%AB-toscane-zomer-2023-cinque-terre.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/xvjcdzew/istock-2056569012.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/crmjhwcm/estivant-single-vakantie-reizen-italie-toscane-zomer-2023-129.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/sfrbu4jb/estivant-single-vakantie-italie-toscane-zomer-2023-montecatini-alto.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/fbeo4ugg/img_1765.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/swaiprez/florence.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/0cshgi4f/istock-641205724.jpg</g:additional_image_link>
+    <g:brand>Estivant</g:brand>
+    <g:product_type>Singlereis &gt; Italië &gt; Rondreis</g:product_type>
+    <g:custom_label_0>Zomer</g:custom_label_0>
+    <g:custom_label_1>30-49 | 40-59 | 50-69 | 55-75</g:custom_label_1>
+    <g:custom_label_2>Hotel</g:custom_label_2>
+    <g:custom_label_4>Rondreis</g:custom_label_4>
+    <g:custom_number_0>1413</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>8</g:custom_number_2>
   </item>
   <item>
     <g:id>288</g:id>
@@ -376,6 +438,35 @@
     <g:custom_number_0>999</g:custom_number_0>
     <g:custom_number_1>8</g:custom_number_1>
     <g:custom_number_2>3</g:custom_number_2>
+  </item>
+  <item>
+    <g:id>433</g:id>
+    <g:title>Singlereis Mallorca</g:title>
+    <g:description>Ga mee op singlereis naar Mallorca. Ontdek samen met een groep leeftijdsgenoten het eiland vanuit de kleine badplaats Ca’n Pastilla. Bekijk deze groepsreis!</g:description>
+    <g:availability>in stock</g:availability>
+    <g:condition>new</g:condition>
+    <g:price>1486.00 EUR</g:price>
+    <g:link>https://www.estivant.nl/singlereizen/spanje/mallorca/</g:link>
+    <g:image_link>https://www.estivant.nl/media/jlholrj0/istock-1166974662.jpg?width=1440&amp;height=775&amp;format=webp&amp;quality=80&amp;v=1dd410945b7d6d0</g:image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/z20b0fsm/mannen-duiken-in-water-mallorca.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/302hrcvt/estivant-singlevakanties-mallorca-palma-de-mallorca-2024-kathedraal.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/ygbp14l5/baai-op-mallorca.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/ypcnrzzb/img-20260728-wa0003.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/gc5nyhr0/la-manga-184-van-90.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/racczx50/estivant-single-solo-vakantie-reis-zomer-spanje-mallorca-terras-2024-fotografe-marjan-naaijer-104.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/q0vhhyzr/michal-malota-i7yo_csgz7k-unsplash.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/kgvftgnv/estivant-single-solo-vakantie-reis-zomer-spanje-mallorca-strand-2024-fotografe-marjan-naaijer-76.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/52wlbxx1/estivant-single-solo-vakantie-reis-zomer-spanje-mallorca-2024-kustlijn-boten.jpg</g:additional_image_link>
+    <g:additional_image_link>https://www.estivant.nl/media/2gbhyjyu/istock-2010701871.jpg</g:additional_image_link>
+    <g:brand>Estivant</g:brand>
+    <g:product_type>Singlereis &gt; Spanje &gt; Strand</g:product_type>
+    <g:custom_label_0>Zomer</g:custom_label_0>
+    <g:custom_label_1>30-49 | 40-59 | 50-69</g:custom_label_1>
+    <g:custom_label_2>Hotel</g:custom_label_2>
+    <g:custom_label_4>Strand</g:custom_label_4>
+    <g:custom_number_0>1486</g:custom_number_0>
+    <g:custom_number_1>8</g:custom_number_1>
+    <g:custom_number_2>4</g:custom_number_2>
   </item>
   <item>
     <g:id>378</g:id>

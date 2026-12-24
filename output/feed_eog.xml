@@ -374,7 +374,7 @@
     <url>https://www.estivant.nl/eenoudervakanties/italie/val-di-sole/</url>
     <name>Eenoudervakantie Val di Sole</name>
     <description>Skiën met je kinderen in een zonnige en sneeuwzekere regio! In Val di Sole beleven jullie de ideale wintersportvakantie, inclusief het goede Italiaanse leven!</description>
-    <price>897.00 EUR</price>
+    <price>797.00 EUR</price>
     <address format="simple">
       <component name="city">Val di Sole</component>
       <component name="region">Italië</component>
@@ -383,7 +383,7 @@
     <neighborhood>Val di Sole</neighborhood>
     <type>Wintersport</type>
     <type>Eenoudervakantie</type>
-    <custom_number_0>897</custom_number_0>
+    <custom_number_0>797</custom_number_0>
     <custom_label_0>Eenoudervakantie</custom_label_0>
     <custom_label_1>Wintersport</custom_label_1>
     <custom_label_2>Winter</custom_label_2>
