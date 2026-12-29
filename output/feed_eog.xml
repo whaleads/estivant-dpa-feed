@@ -626,7 +626,7 @@
     <url>https://www.estivant.nl/eenoudervakanties/oostenrijk/niederau/</url>
     <name>Eenoudervakantie Niederau Winter</name>
     <description>Ga met je kind(eren) op wintersport in Niederau. Ontdek het skigebied in Tirol en geniet van sneeuwpret met andere eenoudergezinnen. Bekijk de reis!</description>
-    <price>1196.00 EUR</price>
+    <price>1097.00 EUR</price>
     <address format="simple">
       <component name="city">Niederau</component>
       <component name="region">Oostenrijk</component>
@@ -635,7 +635,7 @@
     <neighborhood>Niederau</neighborhood>
     <type>Wintersport</type>
     <type>Eenoudervakantie</type>
-    <custom_number_0>1196</custom_number_0>
+    <custom_number_0>1097</custom_number_0>
     <custom_label_0>Eenoudervakantie</custom_label_0>
     <custom_label_1>Wintersport</custom_label_1>
     <custom_label_2>Winter</custom_label_2>
