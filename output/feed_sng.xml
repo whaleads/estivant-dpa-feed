@@ -64,7 +64,7 @@
     <url>https://www.estivant.nl/singlereizen/georgie/rondreis-georgie/</url>
     <name>Singlereis Georgië</name>
     <description>Ga mee op singlereis naar Georgië en maak kennis met dit verrassende land! Raften, paardrijden, grotten, cultuur en fantastisch eten. Bekijk deze groepsreis!</description>
-    <price>1928.00 EUR</price>
+    <price>1940.00 EUR</price>
     <address format="simple">
       <component name="city">Georgië</component>
       <component name="region">Georgië</component>
@@ -73,7 +73,7 @@
     <neighborhood>Georgië</neighborhood>
     <type>Rondreis</type>
     <type>Singlereis</type>
-    <custom_number_0>1928</custom_number_0>
+    <custom_number_0>1940</custom_number_0>
     <custom_label_0>Singlereis</custom_label_0>
     <custom_label_1>Rondreis</custom_label_1>
     <custom_label_2>Zomer</custom_label_2>
